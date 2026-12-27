@@ -1,0 +1,6 @@
+{
+  "name": "Chaperon Rouge 3D",
+  "description": "Un jeu de labyrinthe 3D rétro avec effets sonores 8-bits où le Petit Chaperon Rouge doit rejoindre la maison de Grand-Mère en évitant le loup et en ramassant des pommes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
